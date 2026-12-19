@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter notebook temporary files
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Raw dataset
+data/raw/
